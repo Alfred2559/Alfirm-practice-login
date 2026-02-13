@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alfirm Login Practice</title>
+<style>
+body { font-family: Arial; background: #f5f7fa; text-align:center; padding-top:50px;}
+input { padding:10px; margin:5px; width:200px;}
+button { padding:10px 20px; margin:10px; background:#0a3d62; color:white; border:none; cursor:pointer;}
+#message { margin-top:20px; font-weight:bold; }
+</style>
+</head>
+<body>
+
+<h2>Practice Login - Alfirm</h2>
+<input type="text" id="username" placeholder="Username"><br>
+<input type="password" id="password" placeholder="Password"><br>
+<button onclick="login()">Login</button>
+
+<p id="message"></p>
+
+<script>
+function login() {
+    const user = document.getElementById('username').value;
+    const pass = document.getElementById('password').value;
+
+    // Example login credentials
+    if(user === "testuser" && pass === "1234") {
+        document.getElementById('message').innerHTML = "✅ Login Successful! Welcome, " + user;
+    } else {
+        document.getElementById('message').innerHTML = "❌ Login Failed! Try again.";
+    }
+}
+</script>
+
+</body>
+</html>
